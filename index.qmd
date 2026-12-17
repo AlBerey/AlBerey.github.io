@@ -1,15 +1,16 @@
 ---
 ---
-:::: {.columns}
+::::: {.columns .home-layout}
 
-::: {.column width="25%"}
-![](images/AlBerey.jpg){width=200px}
+:::: {.column width="25%"}
+![](images/AlBerey.jpg){width=200px .profile-photo}
 
 ::: {.photo-caption}
 Photo by [Aaron Demeter](https://www.aarondemeter.com/)\
 Bahen, Fall 2026
 :::
 
+::: {.profile-links}
 [Discover Research](https://discover.research.utoronto.ca/48690-ali-bereyhi){.btn .btn-outline-primary .btn-sm target="_blank"}
 
 [U Toronto Page](https://www.ece.utoronto.ca/people/bereyhi-a/){.btn .btn-outline-primary .btn-sm target="_blank"}
@@ -17,11 +18,10 @@ Bahen, Fall 2026
 [Google Scholar](https://scholar.google.com/citations?user=_lhGcFwAAAAJ&hl=en){.btn .btn-outline-primary .btn-sm target="_blank"}
 
 [LinkedIn](https://ca.linkedin.com/in/alibereyhi){.btn .btn-outline-primary .btn-sm target="_blank"}
-
-
-
 :::
-::: {.column width="75%"}
+
+::::
+:::: {.column width="75%"}
 ### Ali Bereyhi
 ECE Department\
 University of Toronto\
@@ -39,12 +39,13 @@ I received my PhD (in German _Doktor der Ingenieurwissenschaft_) with distinctio
 ## Openings in My Group
 Perspective graduate students are welcome to contact me by email. You can take a look at the [current research](research.qmd) in my team.
 
+- [New:]{style="color: red;"} I am looking for motivated Postdocs to join our research group. The project is on _Quantum-Safe Technology for Multi-agent Systems._ Background on Quantum Cryptography and/or Agentic AI is a plus. If interested, please send me a brief introduction and your CV by email.
+
 ### MEng Research Projects 
 
 Those who are interested in graduate research projects either in the form of _Research Internship_ or _MEng Research Module, e.g., ECE2500,_ may reach out through email. 
 
-- There are currently open projects on _Quantum Machine Learning_ and _AI Safety_
-- [New:]{style="color: red;"} I am looking for motivated Master's students to join a research on _Safety Risks Associated with Malicious Coordination among AI Agents._ The position is full-time, starting _as soon as possible_ and ending on _March 2027._ The project can be undertaken as part of the _MEng Research Module._ If interested, please send me a brief introduction and your CV by email.
+- There are currently open projects on _Quantum Machine Learning_ and _AI Safety._
 
 ### Disclaimer 
 
@@ -55,10 +56,10 @@ Unfortunately, I am not able to respond to all application emails. If you don't 
 <div id="recent-news"></div>
 <p><a href="/news-archive.html">News Archive</a></p>
 
-:::
-
-
 ::::
+
+
+:::::
 
 
  

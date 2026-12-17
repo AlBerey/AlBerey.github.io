@@ -1,5 +1,7 @@
 # People
 
+[__New:__]{style="color: red;"} I am looking for motivated Postdocs to join our research group. The project is on _Quantum-Safe Technology for Multi-agent Systems._ Background on Quantum Cryptography and/or Agentic AI is a plus. If interested, please send me a brief introduction and your CV by email.
+
 ## Research Opportunities
 Prospective students interested on
 

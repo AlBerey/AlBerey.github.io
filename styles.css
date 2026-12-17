@@ -84,17 +84,6 @@ li {
   margin-bottom: 0.3rem;
 }
 
-/* Mobile layout */
-@media (max-width: 768px) {
-  #quarto-content {
-    padding: 15px 18px;
-  }
-
-  body {
-    font-size: 15px;
-  }
-}
-
 .photo-caption {
   font-size: 9px;
   color: #999999;
@@ -249,4 +238,80 @@ li {
 .navbar-nav .nav-link:hover,
 .navbar-nav .nav-link.active {
   color: #175a9e;
+}
+
+@media (max-width: 991.98px) {
+  .navbar-toggler,
+  .navbar-nav .nav-link {
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  body {
+    font-size: 16px;
+  }
+
+  #quarto-content,
+  .navbar > .container-fluid,
+  .navbar > .container,
+  .nav-footer {
+    padding-inline: 16px;
+  }
+
+  #quarto-content {
+    padding-block: 16px;
+  }
+
+  #quarto-document-content {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  div.home-layout {
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .home-layout > .column {
+    /* Pandoc sets the desktop column widths inline. */
+    width: 100% !important;
+    overflow: visible;
+  }
+
+  .home-layout .profile-photo {
+    width: 144px;
+    height: auto;
+  }
+
+  .home-layout .photo-caption {
+    font-size: 12px;
+    color: #666666;
+  }
+
+  .profile-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .profile-links p {
+    margin: 0;
+  }
+
+  .profile-links .btn {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: 12px;
+  }
+
+  .home-layout #ali-bereyhi h3 {
+    margin-top: 0;
+  }
+
+  #recent-news p,
+  #news-archive p {
+    font-size: 1em;
+  }
 }
